@@ -1,0 +1,11 @@
+[package]
+name = "claude-split-notify"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+claude-split-core = { workspace = true }
+chrono = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+notify-rust = { workspace = true }

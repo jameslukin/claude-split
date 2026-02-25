@@ -1,0 +1,15 @@
+[package]
+name = "claude-split-sync"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+claude-split-core = { workspace = true }
+chrono = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }
+anyhow = { workspace = true }
+thiserror = { workspace = true }
+tracing = { workspace = true }
+tokio = { workspace = true }
+notify-rs = { workspace = true }

@@ -1,0 +1,18 @@
+[package]
+name = "claude-split-tui"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+claude-split-core = { workspace = true }
+claude-split-parser = { workspace = true }
+claude-split-sync = { workspace = true }
+claude-split-notify = { workspace = true }
+chrono = { workspace = true }
+ratatui = { workspace = true }
+crossterm = { workspace = true }
+anyhow = { workspace = true }
+tracing = { workspace = true }
+tokio = { workspace = true }
+serde = { workspace = true }
+serde_json = { workspace = true }

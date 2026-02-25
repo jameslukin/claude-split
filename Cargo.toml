@@ -1,0 +1,71 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/core",
+    "crates/parser",
+    "crates/sync",
+    "crates/notify",
+    "crates/tui",
+    "crates/bin/claude-split",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+authors = ["James"]
+license = "MIT"
+
+[workspace.dependencies]
+# Internal crates
+claude-split-core = { path = "crates/core" }
+claude-split-parser = { path = "crates/parser" }
+claude-split-sync = { path = "crates/sync" }
+claude-split-notify = { path = "crates/notify" }
+claude-split-tui = { path = "crates/tui" }
+
+# Async
+tokio = { version = "1", features = ["full"] }
+
+# TUI
+ratatui = "0.29"
+crossterm = "0.28"
+
+# Serialization
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+toml = "0.8"
+
+# Time
+chrono = { version = "0.4", features = ["serde"] }
+
+# Filesystem
+notify-rs = { package = "notify", version = "7" }
+dirs = "6"
+glob = "0.3"
+
+# Desktop notifications
+notify-rust = "4"
+
+# Error handling
+anyhow = "1"
+thiserror = "2"
+
+# Logging
+tracing = "0.1"
+tracing-subscriber = { version = "0.3", features = ["env-filter"] }
+
+# CLI
+clap = { version = "4", features = ["derive"] }
+
+# UUID for machine identification
+hostname = "0.4"
+
+# Path expansion
+shellexpand = "3"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+strip = true

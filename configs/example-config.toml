@@ -1,0 +1,20 @@
+# claude-split configuration
+# Generate with: claude-split init --name "James" --sync-dir "~/Sync/claude-split"
+
+# Your display name shown in the TUI
+display_name = "James"
+
+# Shared directory synced between both machines (via Syncthing, NAS, etc.)
+# Both users must point to the same directory.
+sync_dir = "~/Sync/claude-split"
+
+# Subscription cost in USD
+monthly_cost_usd = 100.0
+
+# Plan multiplier (5 for Max 5x, 20 for Max 20x)
+plan_multiplier = 5
+
+# Alert thresholds as fractions of your fair share.
+# You'll get a notification when you hit each threshold.
+# e.g., 0.5 = 50% of your share, 0.9 = 90% of your share
+alert_thresholds = [0.5, 0.75, 0.9]
